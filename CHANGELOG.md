@@ -1,3 +1,10 @@
+## [2.1.15](https://github.com/cedricfarinazzo/k8s-nyx/compare/v2.1.14...v2.1.15) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#90](https://github.com/cedricfarinazzo/k8s-nyx/issues/90)) ([c351fbc](https://github.com/cedricfarinazzo/k8s-nyx/commit/c351fbc705a69742a66ccb1f09872304dc609a63))
+
 ## [2.1.14](https://github.com/cedricfarinazzo/k8s-nyx/compare/v2.1.13...v2.1.14) (2026-11-10)
 
 
